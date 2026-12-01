@@ -1,5 +1,7 @@
 # Antenna and RF Design Toolkit
 
+![antenna-rf-toolkit technical overview](docs/figure.jpg)
+
 **Job profile: RF / antenna engineer**
 
 - Uniform linear arrays: pattern, steering, tapering, beamwidth and sidelobe level
